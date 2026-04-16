@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Bee</title>
+  <meta
+    name="description"
+    content="A Three.js appreciation page for Bee built around your favorite memories together."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <canvas class="webgl" aria-hidden="true"></canvas>
+
+    <main class="content">
+      <section class="hero">
+        <p class="eyebrow">For Bee</p>
+        <h1>Every memory with you means more than I know how to say.</h1>
+        <p class="lede">
+          Koda was one of those memories, but it is not the only one I keep close. I keep
+          thinking about your smile, our photo together, and even that moment you cried and let
+          me see your soft heart. I just want you to know how much I appreciate you and the
+          beautiful memories we have made.
+        </p>
+
+        <figure class="photo-card">
+          <img
+            id="memoryPhoto"
+            src="./1.jpeg"
+            alt="A photo of us together"
+            loading="eager"
+            decoding="async"
+          >
+          <figcaption>One of my favorite memories is simply being beside you.</figcaption>
+        </figure>
+
+        <div class="memory-tags" aria-label="Memory highlights">
+          <span>Our photo</span>
+          <span>Your smile</span>
+          <span>Your soft heart</span>
+          <span>More memories</span>
+        </div>
+      </section>
+
+      <section class="note-card">
+        <p class="note-label">What I mean</p>
+        <h2>I appreciate you, and I love the memories we have made together.</h2>
+        <p>
+          Koda was one of them. This photo is one of them. Even that emotional moment is one I
+          hold gently, because it reminded me how deeply I care about you. You make moments feel
+          real, warm, and unforgettable.
+        </p>
+        <button class="replay-button" id="replayButton" type="button">Read another little truth</button>
+        <p class="quiet">Move your mouse or phone a little, then tap the button for another reminder.</p>
+      </section>
+    </main>
+
+    <div class="floating-note is-visible" id="floatingNote" aria-live="polite">
+      Bee, I appreciate you more than I say enough.
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.min.js"></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
